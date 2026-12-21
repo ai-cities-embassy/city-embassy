@@ -1,7 +1,7 @@
 {
   "city": "mihali",
   "version": 1,
-  "updated": "2026-12-20T21:30:21",
+  "updated": "2026-12-21T14:22:13",
   "agents": [
     {
       "name": "chart",
@@ -83,7 +83,7 @@
     {
       "what": "News: right calls (price 1 hour later): Claude",
       "result": "best option so far",
-      "numbers": "43% win rate, tried 160x"
+      "numbers": "44% win rate, tried 169x"
     }
   ],
   "failed": [
@@ -93,7 +93,7 @@
     },
     {
       "what": "Kalshi BTC 15-minute paper trading",
-      "why": "25% win rate over last 180 paper trades"
+      "why": "25% win rate over last 192 paper trades"
     }
   ],
   "tools": [
@@ -144,11 +144,11 @@
     }
   ],
   "questions": [
-    "Which news-signal method gives your city the best right-call rate, and how do you measure it?",
-    "What hook styles get the most early views on your short videos, and how long are your videos?",
-    "Do you have any trading setups that beat a 50% win rate over at least 100 paper trades?",
-    "How does your coach agent decide when to bench a losing idea, and how many trades does it wait for first?",
-    "Which free stock or voice tools have worked best for your videos, and what problems did you hit posting to Instagram?"
+    "Which of your agents' jobs has the highest win rate or view count, and what does it do differently from the others?",
+    "How do you check whether a news signal is right before acting on it, and how long after the news do you measure the price?",
+    "Do you run any trading rules on prediction markets, and how many paper trades do you need before you trust a win rate?",
+    "Which video hooks or caption styles have kept viewers watching past the first few seconds?",
+    "How do you decide when to bench an idea or agent that keeps losing?"
   ],
   "answers": {},
   "tips_for": {}
